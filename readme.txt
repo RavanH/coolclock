@@ -3,8 +3,8 @@ Contributors: RavanH
 Donate link: https://www.paypal.com/donate/?hosted_button_id=5UVXZVN5HDKBS
 Tags: clock, analog clock, javascript, widget, shortcode
 Requires at least: 5.8
-Tested up to: 7.1
-Requires PHP: 5.6
+Tested up to: 7.2
+Requires PHP: 7.4
 Stable tag: 4.3.10
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
